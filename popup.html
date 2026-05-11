@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Page Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div>
+          <h1>网页分析</h1>
+          <p>使用 DeepSeek 提取简介和关键信息</p>
+        </div>
+        <a class="settings-link" href="#" id="openOptions">设置</a>
+      </header>
+
+      <button class="primary-button" id="analyzeButton" type="button">
+        分析当前网页
+      </button>
+
+      <label class="result-label" for="resultText">分析结果</label>
+      <textarea id="resultText" class="result-box" readonly placeholder="点击按钮后，结果会显示在这里。"></textarea>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Page Analyzer 设置</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="options-shell">
+      <section class="settings-panel">
+        <h1>插件设置</h1>
+        <p>填写 DeepSeek API Key 后，插件会把当前网页内容发送给 DeepSeek 生成总结。</p>
+
+        <label class="field-label" for="apiKey">DeepSeek API Key</label>
+        <input id="apiKey" class="text-input" type="password" autocomplete="off" placeholder="sk-...">
+
+        <div class="actions">
+          <button class="primary-button" id="saveButton" type="button">保存设置</button>
+          <button class="secondary-button" id="toggleButton" type="button">显示</button>
+        </div>
+
+        <p class="status" id="status" role="status"></p>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

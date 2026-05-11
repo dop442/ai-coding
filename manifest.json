@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Page Analyzer",
+  "description": "Capture the current page and summarize its purpose and key information with DeepSeek.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Page Analyzer"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
